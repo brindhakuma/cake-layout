@@ -1,0 +1,786 @@
+.top{
+    background: rgb(164, 104, 58);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-weight: 700;
+     font-family: "Exo 2", sans-serif;
+}
+
+.second-top{
+    height: 100px;
+    background-color: rgb(250, 230, 201);
+    border: 1px solid brown;
+    display: flex;
+}
+
+.second-top img{
+    height: 90px;
+    margin-left: 45px;
+}
+.second-top nav ul{
+    list-style: none;
+    display: flex;
+    gap: 55px;
+    margin-top: 45px;
+    margin-left: 40px;
+   
+}
+.second-top nav li a{
+    text-decoration: none;
+    color: black;
+    font-weight: 700;
+    font-family: "Exo 2", sans-serif;
+}
+.second-top input{
+    width: 250px;
+    height: 30px;
+    position: relative;
+    border: 1px solid brown;
+    border-radius: 15px;
+    padding: 5px;
+    top: 35px;
+    left: 120px;
+}
+.search-box img{
+    height: 25px;
+    position: absolute;
+    top: 110px;
+    right: 235px;
+}
+.search-box input::placeholder{
+  padding-left: 15px;
+  font-size: 15px;
+}
+.profile{
+    padding-left: 125px;
+    margin-top: 40px;
+}
+.profile img{
+    height: 30px;
+}
+.third-top{
+    height: 320px;
+    background: linear-gradient(to right,rgb(70, 24, 70),rgb(250, 165, 250));
+    display: flex;
+}
+.third-top img{
+    margin-left: 10em;
+    height: 300px;
+}
+.para{
+    color: orange;
+    font-size: 40px;
+    font-weight: 600;
+    font-family: "Exo 2", sans-serif;
+    margin-left: 15%;
+    padding: 75px;
+    
+}
+.para span{
+    color: white;
+    font-size: 35px;
+
+}
+.para-one{
+    margin-left: -2em;
+}
+main{
+    background-color: blanchedalmond;
+    height: 255vh;
+}
+.main-para{
+    font-size: 25px;
+    font-weight: 600;
+     font-family: "Exo 2", sans-serif;
+     padding: 35px;
+     text-align: center;
+}
+.hori-line{
+    display: flex;
+    padding: 15px;
+}
+.hori-line hr{
+    width: 230px;
+    height: 1px;
+    background-color: rgba(203, 119, 16, 0.968);    
+}
+.first{
+    margin-left: 18em;
+    
+}
+.second{
+    margin-right: 18em;
+}
+.rhombus{
+    height: 20px;
+    fill: burlywood;
+    margin-top: -18px;
+}
+.cards{
+    display: grid;
+    grid-template-columns:repeat(4,1fr);
+    grid-template-rows: repeat(2,350px);
+    margin-left: 35px;
+    row-gap: 25px;
+    margin-bottom: 2em;
+}
+.card-item{
+    height: 300px;
+    width: 300px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 15px;
+    font-family: "Exo 2", sans-serif;
+    font-weight: 600;
+    text-align: center;
+    font-size: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+.card-item img{
+    height: 250px;
+    width: 280px;
+    background-color: aliceblue;
+    border-radius: 15px;
+}
+.experience{
+     font-family: "Exo 2", sans-serif;
+     text-align: center;
+}
+.buy{
+    font-family:  "Exo 2", sans-serif;
+    text-align: center;
+}
+.navigation{
+    height: 35px;
+    background-color:  rgb(217, 195, 165);
+    padding: 40px;
+    border-radius: 15px;
+    width: 90%;
+    margin-left: 40px;
+}
+.navigation button{
+    border: none;
+    padding: 10px;
+    margin: 10px;
+    width: 180px;
+    height: 55px;
+    border-radius: 10px;
+    background-color: #7B7834;
+    color: white;
+    font-family:  "Exo 2", sans-serif;
+    font-weight: 600;
+    font-size: large;
+}
+nav{
+    margin-left: 55px;
+    margin-top: -1px;
+   
+}
+.fourcard{
+    display: grid;
+    grid-template-columns:repeat(4,1fr);
+    padding: 40px;
+    
+
+}
+.four-item{
+    border-radius: 15px;
+    height: 370px;
+    width: 320px;
+    border-radius: 15px; 
+    background-color: white;
+    margin-left: 15px;
+}
+.four-item img{
+    height: 300px;
+    width: 320px;
+    
+}
+
+
+.four-item p{
+    text-align: center;
+    font-family: "Exo 2", sans-serif;
+    font-weight: 600;
+    background-color: white;
+    /* height: 80px; */
+    /* width: 320px; */
+    margin-top: -5px;
+    padding: 15px;
+    font-size: large;
+}
+.choose{
+    font-family: "Exo 2", sans-serif;
+    text-align: center;
+}
+.choosepara{
+    text-align: center;
+    font-family: "Exo 2", sans-serif;
+}
+.three{
+    display: flex;
+    gap: 225px;
+    margin-left: 7em;
+    font-family: "Exo 2", sans-serif;
+}
+.three p{
+    padding: 10px;
+    margin-left: -1em;
+}
+footer{
+    background: rgb(164, 104, 58);
+    height: 51vh;
+}
+.footimg{
+    margin-left: 85px;
+    padding: 25px;
+}
+.mainfoot{
+    display: flex;
+    gap: 8em;
+    margin-left: 26em;
+}
+.footcontent{
+    color: white;
+    margin-top: -250px;
+    font-size: large;
+   font-family: "Exo 2", sans-serif;
+   
+}
+.footcontent li{
+    list-style: none;
+    font-family: "Exo 2", sans-serif;
+}
+.last{
+    font-family: "Exo 2", sans-serif;
+    color: white;
+    text-align: center;
+}
+.icons{
+    margin-left: 80em;
+    margin-top: -40px;
+    
+}
+.line{
+    width: 90%;
+    border: 1px solid white;
+}
+.about{
+    height: 50vh;
+    background-color: blanchedalmond;
+    font-family: "Exo 2", sans-serif;
+}
+.detailsabout{
+    letter-spacing: 2px;
+    padding: 10px;
+    margin-left: 35px;
+    
+}
+.second-details{
+    display: flex;
+    height: 60vh;
+    background-color: blanchedalmond;
+   
+    
+}
+.yellowpara{
+    padding: 25px;
+     letter-spacing: 2px;
+}
+.sidebar{
+    height: 190vh;
+    font-family: "Exo 2", sans-serif;
+    display: flex;
+}
+aside{
+    border: 1px solid brown;
+    width: 350px;
+    padding: 1px;
+    height: 174vh;
+    margin: 45px;
+    border-radius: 15px;
+}
+aside ul{
+    list-style: none;
+    padding: 1px;
+   
+}
+aside ul li{
+    padding: 15px;
+    font-size: large;
+    font-weight: 600;
+}
+aside img{
+    margin-bottom: -10px;    
+}
+ hr{
+    border: 1px solid brown;
+    margin-top: -10px;
+    
+}
+.special-heading{
+    margin-left: 210px;
+    padding: 25px;
+}
+.horizontal{
+    margin-top: 15px;
+    margin-left: 358px;
+    position: relative;
+}
+.thirdhori{
+    width: 120px;
+    left: 5px;
+    position: absolute;
+}
+.rhombustwo{
+    position: absolute;
+    bottom: -12px;
+    left: -38px;
+}
+.fourth{
+    width: 120px;
+    position: absolute;
+    left: -155px;
+}
+.specialcards{
+    display: flex;
+    gap: 25px;
+    margin: 35px;
+    margin-left: 15px;
+}
+.cakess{
+    height: 370px;
+    width: 320px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+.birthday{
+    display: flex;
+    gap: 35px;
+    margin-left: 15px;
+}
+.cakess img{
+     height: 250px;
+    width: 270px;
+    border-radius: 15px;
+    margin: 25px;
+}
+.rupees{
+    display: flex;
+    gap: 75px;
+    margin-left: 35px;
+}
+.fifth{
+    width: 200px;
+    border: 1px solid brown;
+    position: absolute;
+    left: 527px;
+}
+.sixth{
+    width: 200px;
+    border: 1px solid brown;
+    position: absolute;
+    right: 527px;
+}
+.snacksline{
+    display: flex;
+    position: relative;
+   
+}
+.snacksimg{
+    position: absolute;
+    left: 734px;
+    top: 198px;
+}
+.snackscakes{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(3,1fr);
+    column-gap: 1px;
+    row-gap: 45px;
+    margin-bottom: 45px;
+}
+.cakesingle{
+    background-color: white;
+    height: 350px;
+    width: 300px;
+    border-radius: 15px;
+    margin-left: 55px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+.cakesingle img{
+    border-radius: 15px;
+    height: 220px;
+    width: 250px;
+    margin: 25px;
+    
+}
+.singlerupees{
+    display: flex;
+    gap: 85px;
+}
+    .form-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr; /* two columns */
+      gap: 30px; /* space between fields */
+      max-width: 800px;
+      margin: 100px;
+      margin-top: 25px;
+    }
+
+     .form-group {
+      display: flex;
+      flex-direction: column;
+      
+    } 
+
+    .form-group.full-width {
+      grid-column: span 2; 
+    }
+
+    label {
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    input {
+      padding: 8px;
+      border: 1.9px solid maroon;
+      border-radius: 6px;
+      outline: none;
+       background-color: blanchedalmond;
+    }
+    .submit{
+        border: none;
+        background-color: #7B7834;
+        padding: 15px;
+        color: white;
+        border-radius: 12px;
+        width: 150px;
+        font-size: large;
+        margin: 12px;
+        margin-left: 295px;
+    }
+    .file{
+        width: 440px;
+    }
+.contactlist ul{
+    list-style: none;
+    padding: 15px;
+    
+}
+.contactlist ul li{
+    font-size: larger;
+}
+.contactlist{
+    margin-right: 185px;
+    margin-top: 155px;
+}
+.number{
+    margin-top: 15px;
+}
+.firstcake img{
+    padding: 25px;
+    margin-left: 55px;
+    width: 350px;
+   
+}
+.loginpage{
+    display: flex;
+    height: 100vh;
+}
+.logindetails{
+    margin-left: 10em;
+    margin-top: 1em;
+}
+.twolink{
+    display: flex;
+    gap: 45px;
+    margin: 40px;
+}
+
+.twolink p{
+    font-size: 20px;
+    
+}
+.twolink a{
+    font-size: 20px;
+    margin-top: 18px;
+    color: blueviolet;
+}
+.loginbutton{
+    margin-left: 140px;
+    padding: 10px;
+    width: 150px;
+    border: none;
+     background-color: #7B7834;
+     color: white;
+     font-size: large;
+     border-radius: 12px;
+    margin-top: -25px;
+}
+.signupbutton{
+    width: 200px;
+    margin-bottom: 25px;
+    padding: 20px;
+    position: relative;
+    margin-left: 115px;
+}
+.logindetailstwo{
+    margin-left: 9em;
+}
+/* Hide both by default */
+.logindetails,
+.logindetailstwo {
+  display: none;
+}
+
+/* When #login is targeted → show login, hide signup */
+#login:target {
+  display: block;
+}
+
+
+/* When #sign is targeted → show signup, hide login */
+#sign:target {
+  display: block;
+}
+
+body:not(:has(:target)) #login {
+  display: block;
+}
+
+.shopcart{
+    width: 1300px;
+    height: 720px;
+    border: 1px solid maroon;
+    margin: 85px;
+    border-radius: 15px;
+}
+
+.shopping{
+    display: flex;
+    justify-content: space-between;
+     font-family: "Exo 2", sans-serif;
+     margin: 35px;
+     
+}
+.shopping h2{
+    margin-left: 55px;
+}
+.remove{
+    text-decoration: underline;
+    color: red;
+    margin-right: 45px;
+}
+#shopline{
+    width: 90%;
+}
+.white{
+    display: flex;
+    gap: 20em;
+   
+    justify-content: space-around;
+}
+.white img{
+    width: 220px;
+    height: 180px;
+    border-radius: 15px;
+    margin: 20px;
+}
+
+.one{
+    font-size: x-large;
+    font-weight: 600;
+   
+}
+.now{
+    margin-right: 55px;
+}
+.now button{
+    border: none;
+    color: white;
+    background-color: #7B7834;
+    padding: 13px;
+    border-radius: 15px;
+    width: 150px;
+    font-size: 15px;
+    margin-left: -25px;
+}
+.now h3{
+    font-size: x-large;
+}
+.review{
+    margin: 95px;
+}
+.reviewimg{
+    width: 550px;
+    height: 500px;
+    border-radius: 15px;
+}
+.sidepara{
+    margin: 45px;
+}
+.location{
+    display: flex;
+
+}
+.location p{
+    font-size: larger;
+}
+.time{
+    background-color: rgb(242, 164, 63);
+    padding: 15px;
+    width: 500px;
+    font-size: larger;
+    border-radius: 10px;
+
+}
+.eighthundred{
+    color: red;
+    font-size: larger;
+    font-weight: 600;
+}
+.weighty{
+    font-size: larger;
+}
+.roundy{
+    border: 1px solid maroon;
+    width: 500px;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: blanchedalmond;
+    
+}
+.oncake{
+    font-size: larger;
+}
+#buttons{
+    border: none;
+    font-size: larger;
+    padding: 11px;
+    border-radius: 10px;
+    background-color: #7B7834;
+    color: white;
+    width: 150px;
+    margin: 20px;
+    margin-left: 75px;
+}
+.birthimage img{
+    width: 300px;
+    height: 250px;
+    margin-left: 65px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+.paymentform{
+    margin-left: 155px;
+}
+.paymentform input{
+    width: 515px;
+    height: 25px;
+    border: 2px solid skyblue;
+    background-color: white;
+    font-size: large;
+    
+}
+.paymentform .firstname{
+    width: 248px;
+    border: 2px solid lightgray;
+}
+.paymentform .lastname{
+    width: 157px;
+     border: 2px solid lightgray;
+}
+.paymethod{
+    width: 1000px;
+    height: 200px;
+    border: 2px solid gray;
+    margin-bottom: 10px;
+    border-radius: 12px;
+    margin-left: 145px;
+    background-color: white;
+}
+.paymethod p{
+    font-size: larger;
+    color: gray;
+
+    
+}
+.paymethod i{
+    padding-left: 30px;
+}
+.upi img{
+    margin-left: 55px;
+    margin: 15px;
+}
+#paynow{
+    text-align: center;
+    width: 800px;
+    padding: 12px;
+    background-color: #7B7834;
+    color: white;
+    margin-left: 225px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+#paynow:hover{
+    background-color: #218838;
+
+}
+#message{
+    display: none;
+    font-size: x-large;
+    color: black;
+    border: 1px solid black;
+    width: 300px;
+    height: 100px;
+    text-align: start;
+    background-color: rgb(236, 227, 227,0.2);
+    position: fixed; 
+    top: 20px;
+    left: 70%;
+}
+#addtocart{
+    display: none;
+    font-size: larger;
+    color: black;
+    border: 1px solid black;
+    width: 280px;
+    height: 100px;
+    text-align: start;
+    
+    position: fixed; 
+    top: 30px;
+    left: 80%;     
+     
+    background: rgba(247, 243, 243, 0.2);
+}
+.addsnacks{
+    width: 120px;
+    background-color: #7B7834;
+    color: white;
+    border-radius: 15px;
+    border: none;
+    font-size: large;
+    padding: 5px;
+    height: 30px;   
+    cursor: pointer; 
+}
+.popup{
+    display: none;
+    font-size: larger;
+    color: black;
+    position: fixed;
+    top: 10px;
+    left: 80%;
+    border: 1px solid black;
+    background: rgba(247, 243, 243);
+    height: 100px;
+    padding: 5px;
+}
+
+
+
